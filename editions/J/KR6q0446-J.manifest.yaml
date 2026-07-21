@@ -19,11 +19,11 @@ metadata:
     short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0446_000-J.yaml, hash: 'sha256:54762fd97d1119e777ccc855fa271cf2a0963622b1765ddd1610895267960642'}
+  - {seq: 0, filename: KR6q0446_000-J.yaml, hash: 'sha256:eaa77764bbe213da137bed13d07851e4ef7d96e6706363f4c91d1013ea40045d'}
   - {seq: 1, filename: KR6q0446_001-J.yaml, hash: 'sha256:717aebc9f5e406f0e10ed4fdd61e6af34100b7194e624ba2c01251b1c0dcbab6'}
   - {seq: 2, filename: KR6q0446_002-J.yaml, hash: 'sha256:63068508a6693650c713065e93e55005096001b3df888e222e4df29506614090'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0446_000-J.markers.yaml, hash: 'sha256:9dc71c268e23ce9707de4c72c0d13ff72d3b66f5bb5c6dd081729db35dcc9dbe'}
+  - {seq: 0, role: markers, filename: assets/KR6q0446_000-J.markers.yaml, hash: 'sha256:104cf90506d34af15fa08ded2b3cf7404d0780f675e2244736e9e1727535f079'}
   - {seq: 1, role: markers, filename: assets/KR6q0446_001-J.markers.yaml, hash: 'sha256:cc4f1fd0bc0d8160ef8927fb78cd373d4ac321af6eab3711400447d3ed7f3f03'}
   - {seq: 2, role: markers, filename: assets/KR6q0446_002-J.markers.yaml, hash: 'sha256:35be06f3928292f60e3235b88e20d8aaa86b001945f4309167f07d8072f58479'}
 table_of_contents:
@@ -967,4 +967,4 @@ table_of_contents:
   label: 題子美張居士像
   type: mulu
   level: 1
-hash: sha256:7ccb0f0992f516f545e6021339de28ccddae6cdfd998c0fc373e59f4c1f9d64a
+hash: sha256:b38983875119ec89b632bc1319f2d1b36795219754e87085f3720600aa300b4d
